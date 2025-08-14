@@ -1,0 +1,2 @@
+# esp32s3cam_test
+esp32s3相机功能测试，基于果云的ESP32S3CAM开发板
